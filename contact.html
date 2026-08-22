@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Latitude Cafe & Restro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="brand">Latitude<span class="dot">°</span></a>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Reserve a Table</a>
+    <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">Find Us</div>
+    <h1>Come find your<br>coordinate.</h1>
+    <p>Near Hotel Arch Manor, in front of DB City Mall, Zone-I, Maharana Pratap Nagar, Bhopal.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid-2 reveal" style="background:none; border:none; align-items:start;">
+
+    <div>
+      <h3 style="margin-bottom:22px;">Visit Details</h3>
+      <div class="info-list">
+        <div><span class="k">Address</span><span class="v">Near Hotel Arch Manor, Infront of DB City Mall,<br>Zone-I, Maharana Pratap Nagar, Bhopal, MP 462011</span></div>
+        <div><span class="k">Phone</span><span class="v">089823 49324</span></div>
+        <div><span class="k">Hours</span><span class="v">Open daily · Closes 12:30 AM</span></div>
+        <div><span class="k">Price</span><span class="v">₹400–1,600 per person</span></div>
+        <div><span class="k">Options</span><span class="v">Dine-in · Drive-through · No-contact delivery</span></div>
+        <div><span class="k">Order Online</span><span class="v"><a href="https://dinein.petpooja.com" target="_blank" rel="noopener" style="color:var(--brass);">dinein.petpooja.com →</a></span></div>
+      </div>
+    </div>
+
+    <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=Latitude+Cafe+%26+Restro,+Maharana+Pratap+Nagar,+Bhopal&output=embed">
+    </iframe>
+
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="grat"><span class="l">RESERVE</span><span class="c">Latitude</span><span class="r">WE'LL CONFIRM SHORTLY</span></div>
+</div>
+
+<section style="border-bottom:none;">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <h2>Send a message</h2>
+      <p>For reservations, private events, or anything else — this form is a demo and doesn't send yet; call us directly for now.</p>
+    </div>
+
+    <form id="contact-form" class="form-grid">
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" placeholder="10-digit number" required>
+      </div>
+      <div class="field">
+        <label for="guests">Party Size</label>
+        <input id="guests" type="number" min="1" placeholder="e.g. 4">
+      </div>
+      <div class="field">
+        <label for="date">Preferred Date & Time</label>
+        <input id="date" type="datetime-local">
+      </div>
+      <div class="field full">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Table for a birthday, rooftop seating, anything else we should know…"></textarea>
+      </div>
+      <div class="field full">
+        <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer;">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span>© Latitude Cafe & Restro, Bhopal</span>
+      <span>23.2599° N, 77.4126° E</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
